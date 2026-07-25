@@ -2,6 +2,7 @@ mod capture_exclusion;
 mod ctrl_double_tap;
 mod cursor_gravity;
 mod drop_window;
+mod elevation;
 mod ole_drop_target;
 mod recycle_bin;
 mod taskbar;
@@ -15,6 +16,7 @@ pub use capture_exclusion::{
 pub use ctrl_double_tap::CtrlDoubleTapController;
 pub use cursor_gravity::{CursorGravityController, CursorSnapshot, TRAIL_SAMPLES};
 pub use drop_window::DropWindow;
+pub use elevation::{is_process_elevated, show_elevated_warning};
 pub use recycle_bin::{recycle_async, show_recycle_failure, RecycleResult};
 pub use taskbar::{
     apply_and_verify as apply_taskbar_exclusion,

@@ -14,6 +14,8 @@ Black Hole Trash is a compact, draggable Windows desktop black hole and a real R
 
 The per-user installer requires no administrator privileges. It is currently unsigned, so Windows SmartScreen may display a warning. Use the `.sha256` asset on the same Release page to verify the download.
 
+Do not use "Run as administrator": Windows UIPI blocks drag-and-drop from a normally running File Explorer into an elevated process. Black Hole Trash now shows a warning and exits if it detects an elevated launch.
+
 ## Current Features
 
 - **Real Recycle Bin drops**: Windows OLE `IDropTarget` accepts Explorer files, folders, and multi-item drops, then recycles them through `IFileOperation + FOFX_RECYCLEONDELETE`.

@@ -14,6 +14,8 @@ Black Hole Trash 是一个小巧、可拖动的 Windows 桌面黑洞，也是一
 
 安装包按当前用户安装，不需要管理员权限。安装包尚未进行代码签名，Windows SmartScreen 可能显示安全提醒；可在同一 Release 页面下载 `.sha256` 文件核对完整性。
 
+请勿使用“以管理员身份运行”：Windows UIPI 会阻止普通权限的文件资源管理器向已提升进程拖放文件；程序检测到提权启动时会提示并退出。
+
 ## 当前功能
 
 - **真实回收站拖放**：通过 Windows OLE `IDropTarget` 接收文件、文件夹和多项目拖放，使用 `IFileOperation + FOFX_RECYCLEONDELETE` 送入回收站。
